@@ -10,10 +10,10 @@ Este espacio centraliza los tutoriales y recursos prácticos necesarios para dom
 
 Haz clic en los siguientes enlaces para acceder a las guías detalladas:
 
-### 1. [[Configuración de Conexión Segura (SSH)](https://github.com/JoacoArriagada/Material_Git/wiki/Configurar-SSH)](https://github.com/JoacoArriagada/Material_Git/wiki/Configurar-SSH)
+### 1. [Configuración de Conexión Segura (SSH)](https://github.com/JoacoArriagada/Material_Git/wiki/Configurar-SSH)
 Aprende a vincular tu computadora personal o del laboratorio con GitHub utilizando llaves SSH. Este es el primer paso obligatorio para trabajar de forma profesional y segura sin ingresar contraseñas constantemente.
 
-### 2. [[Diccionario de Comandos Básicos de Git](https://github.com/JoacoArriagada/Material_Git/wiki/Wiki-Comandos-B%C3%A1sicos-Git)](https://github.com/JoacoArriagada/Material_Git/wiki/Wiki-Comandos-B%C3%A1sicos-Git)
+### 2. [Diccionario de Comandos Básicos de Git](https://github.com/JoacoArriagada/Material_Git/wiki/Wiki-Comandos-B%C3%A1sicos-Git)
 Una guía de referencia rápida con los 20 comandos esenciales. Aquí encontrarás desde cómo iniciar un repositorio hasta cómo resolver conflictos y trabajar en equipo usando ramas.
 
 ---
